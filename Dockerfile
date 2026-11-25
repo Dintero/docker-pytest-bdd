@@ -1,4 +1,4 @@
-FROM python:3.11.15-alpine3.23 AS builder
+FROM python:3.15.2-alpine3.23 AS builder
 RUN apk --no-cache add build-base openssl-dev libffi-dev
 RUN python3 -m venv /opt/venv
 ENV PATH="/opt/venv/bin:$PATH" \
@@ -12,7 +12,7 @@ COPY helpers /tmp/helpers
 RUN --mount=type=cache,target=/root/.cache python3 -m pip install --no-deps /tmp/helpers \
     && rm -rf /tmp/helpers
 
-FROM python:3.11.15-alpine3.23
+FROM python:3.15.2-alpine3.23
 RUN apk --no-cache --update add openssl libffi patch
 COPY --from=builder /opt/venv /opt/venv
 COPY requirements.txt .
