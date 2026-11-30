@@ -24,7 +24,7 @@ MarkupSafe==2.1.5
 msgpack==1.2.4
 packaging==26.4
 parse==1.22.4
-parse-type==0.6.2
+parse-type==0.6.6
 PGPy==0.6.0
 pluggy==1.7.0
 py==1.11.0
