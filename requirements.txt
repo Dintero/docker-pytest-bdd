@@ -32,7 +32,7 @@ pyasn1==0.6.5
 pycodestyle==2.11.0
 pycparser==2.21
 pycryptodome==3.19.1
-pyparsing==3.1.1
+pyparsing==3.3.3
 pyrsistent==0.19.3
 pytest==7.2.0
 pytest-bdd==4.1.0
