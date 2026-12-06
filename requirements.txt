@@ -23,7 +23,7 @@ Mako==1.4.3
 MarkupSafe==2.1.5
 msgpack==1.2.4
 packaging==26.0
-parse==1.19.1
+parse==1.22.4
 parse-type==0.6.2
 PGPy==0.6.0
 pluggy==1.7.0
