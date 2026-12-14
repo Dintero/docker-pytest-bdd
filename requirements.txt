@@ -34,7 +34,7 @@ pycparser==2.23
 pycryptodome==3.24.1
 pyparsing==3.3.3
 pyrsistent==0.20.0
-pytest==7.2.0
+pytest==7.4.4
 pytest-bdd==4.1.0
 pytest-parallel==0.1.1
 python-dateutil==2.9.0.post0
